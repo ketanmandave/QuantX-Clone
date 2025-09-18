@@ -1,0 +1,128 @@
+/* SECTION WRAPPER */
+.pricing-section {
+  background: #f9fafe;
+  padding: 4rem 1.5rem;
+  text-align: center;
+}
+
+.pricing-container {
+  max-width: 1000px;
+  margin: auto;
+}
+
+.pricing-container h2 {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #2b2d42;
+  margin-bottom: 0.5rem;
+}
+
+.pricing-container p {
+  font-size: 1.1rem;
+  color: #6c757d;
+  margin-bottom: 3rem;
+  line-height: 1.6;
+}
+
+/* PRICING CARDS */
+.pricing-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.price-card {
+  background: #ffffff;
+  border-radius: 20px;
+  padding: 2rem;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.06);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.price-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+}
+
+.price-card h3 {
+  font-size: 2.8rem;
+  font-weight: 800;
+  color: #6c63ff;
+  margin-bottom: 0.5rem;
+}
+
+.price-card .sub {
+  font-size: 1rem;
+  color: #495057;
+  margin-bottom: 1.5rem;
+}
+
+.price-card ul {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 2rem 0;
+  color: #495057;
+}
+
+.price-card ul li {
+  margin-bottom: 0.7rem;
+  font-size: 1rem;
+}
+
+/* BUTTON STYLING */
+.pricing-btn {
+  background: #6c63ff;
+  color: #fff;
+  border: none;
+  padding: 0.8rem 2rem;
+  border-radius: 30px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+
+.pricing-btn:hover {
+  background: #5149d2;
+  transform: scale(1.05);
+}
+
+.pricing-btn.outline {
+  background: transparent;
+  border: 2px solid #6c63ff;
+  color: #6c63ff;
+}
+
+.pricing-btn.outline:hover {
+  background: #6c63ff;
+  color: #fff;
+}
+
+/* FEATURED CARD HIGHLIGHT */
+.highlight {
+  border: 2px solid #6c63ff;
+  background: #f3f4ff;
+}
+
+/* RESPONSIVENESS */
+@media (min-width: 768px) {
+  .pricing-grid {
+    flex-direction: row;
+    justify-content: center;
+    gap: 2rem;
+  }
+
+  .price-card {
+    width: 45%;
+  }
+}
+
+@media (min-width: 1024px) {
+  .pricing-container h2 {
+    font-size: 2.5rem;
+  }
+
+  .price-card h3 {
+    font-size: 3rem;
+  }
+}

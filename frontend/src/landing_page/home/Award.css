@@ -1,0 +1,110 @@
+.award-section {
+  background: #f8f9ff;
+  padding: 4rem 1.5rem;
+  display: flex;
+  justify-content: center;
+}
+
+.award-container {
+  display: flex;
+  flex-direction: column-reverse;
+  align-items: center;
+  gap: 2.5rem;
+  max-width: 1200px;
+  width: 100%;
+}
+
+/* IMAGE */
+.award-image img {
+  width: 100%;
+  max-width: 420px;
+  border-radius: 20px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s ease;
+}
+
+.award-image img:hover {
+  transform: scale(1.03);
+}
+
+/* TEXT */
+.award-text {
+  text-align: center;
+  max-width: 600px;
+}
+
+.award-text h2 {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #2b2d42;
+  margin-bottom: 1rem;
+}
+
+.award-text .description {
+  font-size: 1.1rem;
+  color: #6c757d;
+  margin-bottom: 1.8rem;
+  line-height: 1.6;
+}
+
+/* LISTS */
+.award-lists {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.2rem;
+  margin-bottom: 1.5rem;
+}
+
+.award-lists ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.award-lists li {
+  font-size: 1rem;
+  padding: 0.3rem 0;
+  color: #37474f;
+}
+
+/* PRESS LOGOS */
+.press-logos img {
+  max-width: 100%;
+  height: auto;
+  opacity: 0.9;
+  transition: opacity 0.3s ease;
+}
+
+.press-logos img:hover {
+  opacity: 1;
+}
+
+/* RESPONSIVE DESIGN */
+@media screen and (min-width: 768px) {
+  .award-container {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  .award-text {
+    text-align: left;
+  }
+
+  .award-lists {
+    flex-direction: row;
+    justify-content: flex-start;
+    gap: 3rem;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  .award-text h2 {
+    font-size: 1.6rem;
+  }
+
+  .award-text .description {
+    font-size: 1rem;
+  }
+}

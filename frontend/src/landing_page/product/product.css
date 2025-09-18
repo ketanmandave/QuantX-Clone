@@ -1,0 +1,197 @@
+/* Mobile-first responsive Product Page styles */
+
+/* Main product wrapper */
+.product {
+    margin: 2rem 0 0 0 !important;
+}
+
+.zarodha {
+    margin: 1.5rem 0 0 0 !important;
+}
+
+/* Right section specific adjustments */
+.rightsection {
+    padding: 1.5rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+/* Product end section */
+.product_end {
+    font-size: 1rem;
+    line-height: 1.4;
+    text-align: center;
+    padding: 0 1rem;
+}
+
+.product_end a {
+    color: #2563eb;
+    text-decoration: none;
+}
+
+.product_end a:hover {
+    color: #1d4ed8;
+    text-decoration: underline;
+}
+
+/* Universe section */
+.universe {
+    margin-top: 2rem !important;
+    font-size: 1.25rem;
+    font-weight: 500;
+    text-align: center;
+}
+
+/* Company images */
+.company_img {
+    text-align: center;
+    padding: 1rem 0;
+}
+
+.company_img img {
+    padding: 1rem;
+    width: 90%;
+    max-width: 300px;
+    height: auto;
+}
+
+/* Zerodha universe */
+.zarodha_universe {
+    text-align: center;
+    margin-top: 1.5rem;
+}
+
+.zarodha_universe img {
+    width: 80% !important;
+    max-width: 200px;
+    margin-top: 1rem;
+}
+
+.zarodha_universe p {
+    font-size: 0.85rem;
+    font-weight: 500;
+    margin-top: 0.5rem;
+    padding: 0 1rem;
+    line-height: 1.4;
+}
+
+/* Container padding adjustments for mobile */
+.container {
+    padding-left: 1rem;
+    padding-right: 1rem;
+}
+
+/* Tablet styles */
+@media (min-width: 768px) {
+    .product {
+        margin: 4rem 0 0 0 !important;
+    }
+    
+    .zarodha {
+        margin: 3rem 0 0 0 !important;
+    }
+    
+    .rightsection {
+        padding: 3rem;
+    }
+    
+    .product_end {
+        font-size: 1.25rem;
+        padding: 0 2rem;
+    }
+    
+    .universe {
+        margin-top: 4rem !important;
+        font-size: 1.5rem;
+    }
+    
+    .company_img {
+        padding: 2rem 0;
+    }
+    
+    .company_img img {
+        padding: 2rem;
+        width: 75%;
+        max-width: 400px;
+    }
+    
+    .zarodha_universe {
+        margin-top: 2rem;
+    }
+    
+    .zarodha_universe img {
+        width: 60% !important;
+        max-width: 250px;
+        margin-top: 2rem;
+    }
+    
+    .zarodha_universe p {
+        font-size: 0.9rem;
+        padding: 0 2rem;
+    }
+    
+    .container {
+        padding-left: 1.5rem;
+        padding-right: 1.5rem;
+    }
+}
+
+/* Desktop styles */
+@media (min-width: 992px) {
+    .product {
+        margin: 6rem 0 0 0 !important;
+    }
+    
+    .zarodha {
+        margin: 5rem 0 0 0 !important;
+    }
+    
+    .rightsection {
+        padding: 5rem;
+    }
+    
+    .product_end {
+        font-size: 1.5rem;
+        padding: 0;
+    }
+    
+    .universe {
+        margin-top: 7rem !important;
+        font-size: 2rem;
+    }
+    
+    .company_img {
+        padding: 3rem 0;
+    }
+    
+    .company_img img {
+        padding: 3rem;
+        width: 70%;
+    }
+    
+    .zarodha_universe {
+        margin-top: 3rem;
+    }
+    
+    .zarodha_universe img {
+        width: 50% !important;
+        margin-top: 55px;
+    }
+    
+    .zarodha_universe p {
+        font-size: 1rem;
+        padding: 0;
+    }
+}
+
+/* Extra large screens */
+@media (min-width: 1200px) {
+    .product {
+        margin: 10rem 0 0 0 !important;
+    }
+    
+    .zarodha {
+        margin: 100px 0 0 0 !important;
+    }
+}

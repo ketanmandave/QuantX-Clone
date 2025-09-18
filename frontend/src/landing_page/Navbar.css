@@ -1,0 +1,141 @@
+/* Navbar Container */
+.main-navbar {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  z-index: 999;
+  background: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(10px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+  transition: all 0.3s ease;
+}
+
+.navbar-content {
+  display: flex;
+  width: 100%;
+  justify-content: space-between; /* Logo left, menu right */
+  align-items: center;
+  padding: 0.8rem 2rem;
+  max-width: 1300px;
+  margin: 0 auto; /* Center container */
+}
+
+/* Logo */
+.brand img {
+  height: auto;
+  max-height: 60px;
+  width: auto;
+  max-width: 180px;
+  border-radius: 50px;
+}
+
+/* Nav Links */
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+}
+
+.nav-link,
+.btn-primary {
+  font-weight: 500;
+  font-size: 1rem;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.nav-link {
+  color: #333;
+}
+
+.nav-link.active,
+.nav-link:hover {
+  color: #0057ff;
+  border-bottom: 2px solid #0057ff;
+}
+
+.btn-primary {
+  padding: 8px 20px;
+  background-color: #0057ff;
+  color: white;
+  border-radius: 20px;
+}
+
+.btn-primary:hover {
+  background-color: #003fbb;
+}
+
+/* Hamburger Menu */
+.hamburger {
+  display: none;
+  flex-direction: column;
+  gap: 5px;
+  cursor: pointer;
+}
+
+.hamburger span {
+  width: 25px;
+  height: 3px;
+  background: #333;
+  border-radius: 2px;
+  transition: all 0.3s ease;
+}
+
+.hamburger.active span:nth-child(1) {
+  transform: rotate(45deg) translate(5px, 5px);
+}
+.hamburger.active span:nth-child(2) {
+  opacity: 0;
+}
+.hamburger.active span:nth-child(3) {
+  transform: rotate(-45deg) translate(5px, -5px);
+}
+
+/* Responsive Menu */
+@media (max-width: 768px) {
+  .hamburger {
+    display: flex;
+  }
+
+  .nav-links {
+    position: fixed;
+    top: 0;
+    right: 0;
+    height: 100vh;
+    width: 100%;
+    max-width: 280px;
+    background: #fff;
+    flex-direction: column;
+    align-items: center; /* center menu items horizontally */
+    justify-content: flex-start;
+    padding: 2rem 1.5rem;
+    gap: 1.5rem;
+    box-shadow: -2px 4px 12px rgba(0, 0, 0, 0.1);
+    transform: translateX(100%);
+    transition: transform 0.3s ease;
+  }
+
+  .nav-links.open {
+    transform: translateX(0);
+  }
+
+  .nav-link,
+  .btn-primary {
+    font-size: 1.1rem;
+    text-align: center; /* center text in mobile menu */
+  }
+}
+
+/* Extra small screens */
+@media (max-width: 480px) {
+  .navbar-content {
+    padding: 0.5rem 1rem;
+  }
+  .brand img {
+    max-height: 45px;
+    max-width: 130px;
+  }
+  .nav-links {
+    padding: 2rem 1rem;
+  }
+}

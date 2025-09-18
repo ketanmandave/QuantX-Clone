@@ -1,0 +1,167 @@
+.hero-section {
+  padding: 5rem 2rem;
+  background-color: #f8fbff;
+  font-family: 'Segoe UI', sans-serif;
+  color: #1c1e21;
+}
+
+.hero-container {
+  max-width: 1300px;
+  margin: 0 auto;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 3rem;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+
+/* LEFT SIDE */
+.hero-left {
+  flex: 1 1 60%;
+  padding-right: 2rem;
+}
+
+.hero-left h1 {
+  font-size: 2.6rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+  color: #123;
+  line-height: 1.3;
+}
+
+.hero-left p {
+  font-size: 1.15rem;
+  margin-bottom: 1.5rem;
+  color: #555;
+  max-width: 90%;
+}
+
+.hero-box {
+  background-color: #e6f1fc;
+  padding: 1.5rem;
+  border-left: 4px solid #007bff;
+  border-radius: 8px;
+}
+
+.hero-box p {
+  margin-bottom: 1rem;
+  line-height: 1.6;
+}
+
+/* RIGHT SIDE */
+.hero-right {
+  flex: 1 1 35%;
+}
+
+.hero-right h2 {
+  font-size: 2rem;
+  margin-bottom: 2rem;
+  text-align: center;
+  color: #123;
+}
+
+.founder-card {
+  background: #ffffff;
+  padding: 2rem;
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+  margin-bottom: 3rem;
+}
+
+.founder-card .profile-img {
+  width: 160px;
+  height: 160px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 3px solid #dee2e6;
+  margin: 0 auto;
+}
+
+.founder-card h3 {
+  margin-top: 1rem;
+  font-size: 1.5rem;
+}
+
+.position {
+  font-size: 0.95rem;
+  color: #777;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+}
+
+.team-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+    justify-content: center;
+    align-items: stretch; /* ✅ makes all cards equal height */
+}
+
+.team-member {
+    background: #ffffff;
+    padding: 1.5rem;
+    width: 220px;
+    max-width: 100%;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+
+    display: flex;             /* ✅ makes content inside flexible */
+    flex-direction: column;    /* ✅ stack items vertically */
+    justify-content: space-between; /* ✅ distributes space evenly */
+}
+
+
+.team-member:hover {
+  transform: translateY(-5px);
+}
+
+.profile-img-sm {
+  margin: 0 auto;
+  width: 100px;
+  height: 100px;
+  object-fit: cover;
+  border-radius: 50%;
+  margin-bottom: 0.5rem;
+}
+
+/* RESPONSIVE */
+@media (max-width: 992px) {
+  .hero-left, .hero-right {
+    flex: 1 1 100%;
+    padding-right: 0;
+  }
+
+  .hero-left h1 {
+    font-size: 2.2rem;
+    text-align: center;
+  }
+
+  .hero-left p {
+    text-align: center;
+    max-width: 100%;
+  }
+
+  .hero-box {
+    margin-top: 1rem;
+  }
+}
+
+@media (max-width: 576px) {
+  .hero-section {
+    padding: 2rem 1rem;
+  }
+
+  .hero-left h1 {
+    font-size: 1.7rem;
+  }
+
+  .hero-left p, .hero-box p {
+    font-size: 0.95rem;
+  }
+
+  .founder-card {
+    padding: 1.5rem;
+  }
+}

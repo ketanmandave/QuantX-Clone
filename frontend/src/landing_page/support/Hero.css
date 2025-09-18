@@ -1,0 +1,152 @@
+/* Section Styling */
+.support-hero {
+  background: #f9fafc;
+  padding: 4rem 1rem;
+  font-family: "Segoe UI", Tahoma, sans-serif;
+}
+
+/* Global Container for Centered Content */
+.container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 1rem;
+}
+
+/* Top Bar */
+.support-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 2rem;
+}
+
+.support-header h3 {
+  font-weight: 700;
+  color: #1e293b;
+  font-size: 1.5rem;
+}
+
+.track-link {
+  color: #2563eb;
+  text-decoration: none;
+  font-weight: 500;
+  font-size: 1rem;
+}
+
+.track-link:hover {
+  text-decoration: underline;
+}
+
+/* Main Grid */
+.support-grid {
+  display: flex;
+  gap: 2rem;
+  flex-wrap: wrap;
+}
+
+/* Left Column */
+.support-left {
+  flex: 1;
+  min-width: 320px;
+}
+
+.support-left h2 {
+  font-size: 1.3rem;
+  font-weight: 600;
+  color: #1f2937;
+  margin-bottom: 1rem;
+  line-height: 1.4;
+}
+
+/* Search Bar */
+.search-bar {
+  display: flex;
+  gap: 0.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.search-bar input {
+  flex: 1;
+  padding: 0.8rem 1rem;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  font-size: 0.95rem;
+}
+
+.search-bar button {
+  background: #2563eb;
+  color: white;
+  border: none;
+  padding: 0.8rem 1.2rem;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: background 0.2s ease;
+}
+
+.search-bar button:hover {
+  background: #1d4ed8;
+}
+
+/* Quick Links */
+.quick-links h4 {
+  margin-bottom: 0.6rem;
+  color: #374151;
+}
+
+.link-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+}
+
+.link-list a {
+  background: #eef2ff;
+  color: #3730a3;
+  padding: 0.4rem 0.8rem;
+  border-radius: 6px;
+  font-size: 0.9rem;
+  text-decoration: none;
+  transition: background 0.2s ease;
+}
+
+.link-list a:hover {
+  background: #e0e7ff;
+}
+
+/* Right Column */
+.support-right {
+  flex: 0.7;
+  min-width: 260px;
+}
+
+.support-right h4 {
+  margin-bottom: 1rem;
+  color: #374151;
+}
+
+.support-right ul {
+  list-style: none;
+  padding: 0;
+}
+
+.support-right li {
+  margin-bottom: 0.6rem;
+}
+
+.support-right a {
+  color: #2563eb;
+  text-decoration: none;
+  font-size: 0.95rem;
+}
+
+.support-right a:hover {
+  text-decoration: underline;
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+  .support-grid {
+    flex-direction: column;
+  }
+}

@@ -1,0 +1,52 @@
+.create-ticket {
+  padding: 4rem 1rem;
+  background: #ffffff;
+}
+
+.section-title {
+  text-align: center;
+  font-size: 2rem;
+  font-weight: 700;
+  color: #1e293b;
+  margin-bottom: 2.5rem;
+}
+
+.ticket-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1.5rem;
+}
+
+.ticket-card {
+  background: #f9fafc;
+  border-radius: 12px;
+  padding: 1.5rem;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.06);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  display: flex;
+  flex-direction: column;
+}
+
+.ticket-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+}
+
+.ticket-card h4 {
+  color: #1f2937;
+  font-size: 1.2rem;
+  margin-bottom: 1rem;
+}
+
+.ticket-card a {
+  display: block;
+  color: #2563eb;
+  text-decoration: none;
+  font-size: 0.95rem;
+  margin: 0.3rem 0;
+  transition: color 0.2s ease;
+}
+
+.ticket-card a:hover {
+  color: #1d4ed8;
+}

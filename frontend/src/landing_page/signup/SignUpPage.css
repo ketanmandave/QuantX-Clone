@@ -1,0 +1,126 @@
+/* Container centers everything */
+.signup-container {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #f5f7fa, #dfe9f3);
+  padding: 20px;
+}
+
+/* Card */
+.signup-card {
+  background: white;
+  max-width: 400px;
+  width: 100%;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+/* Title */
+.signup-title {
+  font-size: 24px;
+  margin-bottom: 5px;
+  color: #333;
+}
+
+.signup-subtitle {
+  font-size: 14px;
+  color: #666;
+  margin-bottom: 20px;
+}
+
+/* Form */
+.signup-form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.signup-form input {
+  padding: 12px;
+  font-size: 14px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  outline: none;
+  transition: border-color 0.3s ease;
+}
+
+.signup-form input:focus {
+  border-color: #007bff;
+}
+
+/* Password field wrapper */
+.password-field {
+  display: flex;
+  position: relative;
+}
+
+.password-field input {
+  flex: 1;
+  padding-right: 60px;
+}
+
+.toggle-btn {
+  position: absolute;
+  right: 8px;
+  top: 8px;
+  padding: 5px 10px;
+  border: none;
+  background: none;
+  cursor: pointer;
+  font-size: 13px;
+  color: #007bff;
+}
+
+.toggle-btn:hover {
+  text-decoration: underline;
+}
+
+/* Submit button */
+.signup-btn {
+  background: #007bff;
+  color: white;
+  font-size: 16px;
+  border: none;
+  border-radius: 8px;
+  padding: 12px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.signup-btn:hover {
+  background: #0056b3;
+}
+
+/* Footer */
+.signup-footer {
+  margin-top: 15px;
+  font-size: 14px;
+}
+
+.signup-footer a {
+  color: #007bff;
+  text-decoration: none;
+}
+
+.signup-footer a:hover {
+  text-decoration: underline;
+}
+
+/* Responsive Design */
+@media (max-width: 480px) {
+  .signup-card {
+    padding: 20px;
+  }
+
+  .signup-title {
+    font-size: 20px;
+  }
+
+  .signup-btn {
+    font-size: 14px;
+  }
+}
