@@ -1,5 +1,5 @@
 import React from 'react';
-import "@/landing_page/product/LeftSection.css";
+import "@/landing_page/product/Leftsection.css";
 
 function LeftSection({ imageURL, productName, productDescription, tryDemo, learnMore, googlePlay, appStore }) {
     return (
